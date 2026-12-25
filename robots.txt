@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://7development411-cmd.github.io/after-death-guide/sitemap.xml
